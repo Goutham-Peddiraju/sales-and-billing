@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.sgims.salesservice.controller.SalesControllerTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.008 s -- in com.sgims.salesservice.controller.SalesControllerTest

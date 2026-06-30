@@ -1,0 +1,3 @@
+com\sgims\salesservice\service\impl\SalesServiceImplTest.class
+com\sgims\salesservice\controller\SalesControllerTest.class
+com\sgims\salesservice\controller\InvoiceReportControllerTest.class
